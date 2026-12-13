@@ -8,4 +8,4 @@ Presto Agent Skills 为 AI 助手提供可复用的教学、办公和研究流�
 - 需要核对成品、诊断导出问题或处理历史版本，查[交付与排障](https://github.com/Presto-io/Presto-Agent-Skills/wiki/Delivery-and-Troubleshooting)。
 - 要新增、修改或发布技能，查[贡献与维护](https://github.com/Presto-io/Presto-Agent-Skills/wiki/Contributing)。
 
-具体命令、规则和支持文件以仓库 `main` 上的技能入口为准。本站目录根据 2026 年 12 月 14 日的公开主线整理。 [仓库首页](https://github.com/Presto-io/Presto-Agent-Skills) · [核对时的主线提交](https://github.com/Presto-io/Presto-Agent-Skills/commit/38f6099e20a6c2d58f1d5d9d238bf97780d168dd)
+具体命令、规则和支持文件以仓库 `main` 上的技能入口为准。本站目录根据 2026 年 12 月 14 日的公开主线整理。 [仓库首页](https://github.com/Presto-io/Presto-Agent-Skills) · [核对时的主线提交](https://github.com/Presto-io/Presto-Agent-Skills/commit/f0d0254b0477f73bd3374759484f8fec46ee2c71)

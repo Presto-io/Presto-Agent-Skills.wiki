@@ -21,6 +21,7 @@
 | 技能 | 适用任务 |
 | --- | --- |
 | [zhigui-ppt-content-review](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/zhigui-ppt-content-review/SKILL.md) | 对照适用赛制审阅成长、就业赛道的 PPT、讲稿、提纲等内容，定位证据缺口与改法。 |
+| [zhigui-ppt-generation](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/zhigui-ppt-generation/SKILL.md) | 将职规赛材料提取成 Markdown，按选手选择内置样式并生成逐页提示词。Banana CLI 可连接时导出各自的 PPTX。 |
 | [graduate-resume](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/graduate-resume/SKILL.md) | 核实毕业生简历事实，按通用或定向需求生成简历与版式合集。 |
 | [vocational-theory-exam](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/vocational-theory-exam/SKILL.md) | 按标准、题库或教材编写认定理论卷及独立答案。 |
 | [vocational-practical-exam](https://github.com/Presto-io/Presto-Agent-Skills/blob/main/skills/vocational-practical-exam/SKILL.md) | 编写认定实操试卷和评分表，或按原模板重构实操卷。 |
